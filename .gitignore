@@ -1,0 +1,16 @@
+# Ignore all bin directories
+bin/
+
+# Ignore all obj directories
+obj/
+
+# Ignore all obj directories
+.vs/
+
+# Ignore all ErrorLog directories
+ErrorLog.txt
+
+# Other rules...
+*.log
+*.tmp
+
